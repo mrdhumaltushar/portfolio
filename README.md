@@ -1,38 +1,39 @@
-# Tushar Dhumal | Executive Portfolio
+# Tushar Dhumal | Power BI & Microsoft Fabric Portfolio
 
-> **Microsoft PL-300 Certified Power BI Developer & Data Analyst**  
-> Dynamic, Awwwards-inspired portfolio built with modern HTML5, CSS3, JavaScript, SVG graphics, and the iconic Automotive M Motorsport design system.
-
----
-
-## 🚀 Live Demo
-🔗 **[Live Portfolio URL](https://mrdhumaltushar.github.io/portfolio/)**
+> **Microsoft PL-300 & DP-600 Certified Power BI Developer & Fabric Analytics Engineer**  
+> Live dual-mode portfolio featuring an instant-load executive edition and an interactive multiplayer swarm edition with procedural Web Audio.
 
 ---
 
-## 🛠️ Tech Stack & Key Competencies
-- **Business Intelligence**: Microsoft Power BI (Expert), Advanced DAX, Custom HTML5/D3.js Visual Components, Tableau.
-- **Cloud Architecture & ETL**: Microsoft Fabric, Azure SQL Database, Power Query (M Language), Star Schema Modeling.
-- **Enterprise Automation**: Power Automate, Power Apps, Python for Analytics, GenAI Automation Scripts.
-- **Business & Financial Analysis**: Financial Modeling, Variance Analysis, BRD Documentation, C-Suite Reporting.
+## Live Demos
+- **Clean Instant Portfolio**: **[mrdhumaltushar.github.io/portfolio/](https://mrdhumaltushar.github.io/portfolio/)**
+- **Interactive Swarm Portfolio**: **[mrdhumaltushar.github.io/portfolio/animated/](https://mrdhumaltushar.github.io/portfolio/animated/)**
 
 ---
 
-## 📁 Repository Structure
+## Tech Stack & Core Competencies
+- **BI & Semantic Modeling**: Microsoft Power BI (PBIP, Desktop & Service), **PL-300 Certified**, Advanced DAX, Star Schema Modeling, Power Query (M), Git Version Control.
+- **Microsoft Fabric & Cloud ETL**: **DP-600 Certified**, OneLake, Data Factory Pipelines, Dataflows Gen2, PySpark Notebooks, V-Order Delta Parquet, Direct Lake, T-SQL Warehouse, Azure SQL, ERPNext REST APIs.
+- **Data Governance & AI Workflows**: Row-Level / Column-Level / Page-Level Security (`RLS / CLS / PLS`), RBAC, Automated Data Masking, ISO/IEC 27001–Aligned Access Controls, Power BI MCP, Python & Pandas, React.js Dashboards, Power Automate & Power Apps.
+- **Financial MIS & Domain**: P&L vs. Budget, Balance Sheet, ROIC %, Cash Flow, Working Capital Days, EBITDA Movement, AR/AP & DSO Ageing, Customer Cohorts, BRDs.
+
+---
+
+## Repository Structure
+```text
+├── index.html                           # Clean instant-load portfolio
+├── style.css                            # Design tokens & responsive layout
+├── script.js                            # Project filters, carousel & lightbox modal
+├── animated/                            # Interactive 10-agent swarm & Web Audio edition
+├── fleet-dashboard/                     # Automotive BI dashboard showcase visuals
+├── user_cutout_clean.png                # Optimized transparent portrait
+├── Tushar_Dhumal_PowerBI_Developer.pdf  # Latest Resume PDF (PL-300 & DP-600)
+└── BebasNeue.ttf                        # Display typography asset
 ```
-├── index.html                  # Main responsive single-page application
-├── style.css                   # Automotive M Motorsport design tokens & styles
-├── script.js                   # Interactive filters, live clock & animations
-├── user_cutout_clean.png       # Optimized transparent executive portrait
-├── Tushar_Dhumal_PowerBI_Developer.pdf    # Downloadable resume PDF
-├── BebasNeue.ttf               # Display typography asset
-└── .gitignore                  # Git exclusions for clean repository
-```
 
 ---
 
-## 📬 Contact & Connect
-- **LinkedIn**: [linkedin.com/in/tushar-dhumal](https://linkedin.com/in/tushar-dhumal)
-- **Email**: mr.dhumal.tushar@gmail.com
-- **Phone**: +91 9370998557
-
+## Connect
+- **GitHub**: [github.com/mrdhumaltushar](https://github.com/mrdhumaltushar)
+- **LinkedIn**: [linkedin.com/in/tushar-dhumal](https://www.linkedin.com/in/tushar-dhumal)
+- **Email**: `mr.dhumal.tushar@gmail.com`
