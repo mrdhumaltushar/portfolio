@@ -47,7 +47,7 @@ html {
   font-size: 16px;
   background-color: var(--bg-dark);
   overflow-x: hidden;
-  max-width: 100vw;
+  max-width: 100%;
 }
 
 body {
@@ -56,7 +56,7 @@ body {
   color: var(--text-white);
   line-height: 1.6;
   overflow-x: hidden;
-  max-width: 100vw;
+  max-width: 100%;
   position: relative;
   -webkit-font-smoothing: antialiased;
 }
@@ -482,7 +482,7 @@ body {
   color: var(--m-light-blue);
   font-family: var(--font-sans);
   font-weight: 800;
-  font-size: clamp(1.15rem, 1.8vw, 1.75rem);
+  font-size: clamp(1.05rem, 1.45vw, 1.48rem);
   line-height: 1.15;
   text-transform: uppercase;
   color: var(--primary-blue-hover);
@@ -3569,12 +3569,12 @@ body {
 @media (max-width: 768px) {
   html, body {
     overflow-x: hidden !important;
-    max-width: 100vw !important;
+    max-width: 100% !important;
   }
 
   .navbar {
     padding: 0.85rem 1.25rem !important;
-    max-width: 100vw !important;
+    max-width: 100% !important;
   }
 
   .nav-container {
@@ -3585,7 +3585,7 @@ body {
 
   .container {
     padding: 0 1rem !important;
-    max-width: 100vw !important;
+    max-width: 100% !important;
     overflow-x: hidden !important;
   }
 
@@ -3918,3 +3918,5 @@ body {
 .hero-interactive-badge:hover .badge-arrow {
   transform: translateX(3px);
 }
+
+/* Screen-reader only utility for SEO H1 */ .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; } /* Tablet hero-right centering */ @media (max-width: 992px) { .hero-right { grid-column: auto !important; align-items: center !important; justify-content: center !important; margin: 0 auto !important; width: 100% !important; } } /* Mobile workflow diagram stacking */ @media (max-width: 480px) { .banner-workflow { flex-direction: column !important; gap: 0.45rem !important; align-items: center !important; } .banner-workflow .wf-arrow { transform: rotate(90deg); } } /* Keyboard accessibility focus rings */ :focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; } /* Reduced motion preference */ @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
