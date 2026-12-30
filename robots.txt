@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrdhumaltushar.github.io/portfolio/sitemap.xml
