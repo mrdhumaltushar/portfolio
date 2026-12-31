@@ -4031,3 +4031,81 @@ body {
     -webkit-line-clamp: unset !important;
   }
 }
+
+
+/* ===================================================================
+   SKILLS & EXPERTISE: 4-IN-1-ROW VERTICAL CARDS (4 / 2 / 1)
+   =================================================================== */
+#skills .container {
+  max-width: 1400px !important;
+}
+
+.bento-skills-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 1.25rem !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1199px) {
+  .bento-skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 639px) {
+  .bento-skills-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.bento-card {
+  padding: 1.35rem 1.15rem !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.bento-header {
+  flex-wrap: wrap !important;
+  gap: 0.65rem !important;
+  margin-bottom: 0.9rem !important;
+}
+
+.bento-title-group h3 {
+  font-size: 1.05rem !important;
+  line-height: 1.25 !important;
+}
+
+.bento-badge-metric {
+  font-size: 0.7rem !important;
+  padding: 0.25rem 0.6rem !important;
+}
+
+.bento-desc {
+  font-size: 0.84rem !important;
+  line-height: 1.48 !important;
+  margin-bottom: 1rem !important;
+}
+
+.bento-highlights-row {
+  grid-template-columns: 1fr !important;
+  gap: 0.45rem !important;
+  padding: 0.65rem 0.75rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.bento-hl-item {
+  font-size: 0.78rem !important;
+}
+
+.bento-chips-group {
+  gap: 0.4rem !important;
+  margin-top: auto !important;
+}
+
+.bento-chip {
+  padding: 0.28rem 0.55rem !important;
+  font-size: 0.72rem !important;
+}
