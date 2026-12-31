@@ -3963,3 +3963,71 @@ body {
     max-height: 210px !important;
   }
 }
+
+
+/* Compact Fixed Card Height & Clamped Descriptions */
+@media (min-width: 640px) {
+  .project-card {
+    height: 525px !important;
+    min-height: 525px !important;
+    max-height: 525px !important;
+  }
+}
+
+.project-banner,
+.project-carousel-banner {
+  height: 215px !important;
+  min-height: 215px !important;
+  max-height: 215px !important;
+}
+
+.project-body {
+  padding: 1rem 1.1rem !important;
+  gap: 0.35rem !important;
+  overflow: hidden !important;
+}
+
+.project-tags {
+  gap: 0.35rem !important;
+  margin-bottom: 0.25rem !important;
+}
+
+.project-tags span {
+  font-size: 0.68rem !important;
+  padding: 0.16rem 0.48rem !important;
+}
+
+.project-title {
+  font-size: 1.02rem !important;
+  line-height: 1.25 !important;
+  margin-bottom: 0.25rem !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+.project-summary {
+  font-size: 0.83rem !important;
+  line-height: 1.42 !important;
+  margin-bottom: 0.25rem !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 4 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+}
+
+.automotive-metrics-mini {
+  display: none !important;
+}
+
+@media (max-width: 639px) {
+  .project-card {
+    height: auto !important;
+    min-height: auto !important;
+    max-height: none !important;
+  }
+  .project-summary {
+    -webkit-line-clamp: unset !important;
+  }
+}
