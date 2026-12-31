@@ -4109,3 +4109,36 @@ body {
   padding: 0.28rem 0.55rem !important;
   font-size: 0.72rem !important;
 }
+
+
+/* Verified Cross-Profile Footer Links */
+.footer-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 0.55rem;
+  font-size: 0.82rem;
+}
+
+.footer-profile-links a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.footer-profile-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-profile-links span {
+  color: #475569;
+}
+
+@media (max-width: 768px) {
+  .footer-profile-links {
+    justify-content: center;
+  }
+}
